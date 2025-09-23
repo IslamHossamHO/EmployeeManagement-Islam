@@ -1,0 +1,14 @@
+﻿using System.ComponentModel.DataAnnotations;
+
+namespace EmployeeManagment.Models
+{
+    public class Project
+    {
+        [Key]
+        public int Id { get; set; }
+        public required string Name { get; set; }
+        public required string Description { get; set; }
+        
+        public IList<Employee> Employees { get; set; }
+    }
+}
