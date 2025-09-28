@@ -11,8 +11,8 @@ using Microsoft.EntityFrameworkCore.Storage.ValueConversion;
 namespace EmployeeManagment.Migrations
 {
     [DbContext(typeof(AppDbContext))]
-    [Migration("20250923165552_First")]
-    partial class First
+    [Migration("20250928183238_InitialCreate")]
+    partial class InitialCreate
     {
         /// <inheritdoc />
         protected override void BuildTargetModel(ModelBuilder modelBuilder)
@@ -161,7 +161,7 @@ namespace EmployeeManagment.Migrations
                     b.HasOne("EmployeeManagment.Models.Department", "Department")
                         .WithMany()
                         .HasForeignKey("DepartmentID")
-                        .OnDelete(DeleteBehavior.Restrict)
+                        .OnDelete(DeleteBehavior.Cascade)
                         .IsRequired();
 
                     b.HasOne("EmployeeManagment.Models.Department", null)
@@ -188,14 +188,12 @@ namespace EmployeeManagment.Migrations
 
             modelBuilder.Entity("EmployeeManagment.Models.Department", b =>
                 {
-                    b.Navigation("Employee")
-                        .IsRequired();
+                    b.Navigation("Employee");
                 });
 
             modelBuilder.Entity("EmployeeManagment.Models.Employee", b =>
                 {
-                    b.Navigation("Contract")
-                        .IsRequired();
+                    b.Navigation("Contract");
                 });
 #pragma warning restore 612, 618
         }

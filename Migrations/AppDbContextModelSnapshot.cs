@@ -158,7 +158,7 @@ namespace EmployeeManagment.Migrations
                     b.HasOne("EmployeeManagment.Models.Department", "Department")
                         .WithMany()
                         .HasForeignKey("DepartmentID")
-                        .OnDelete(DeleteBehavior.Restrict)
+                        .OnDelete(DeleteBehavior.Cascade)
                         .IsRequired();
 
                     b.HasOne("EmployeeManagment.Models.Department", null)
@@ -185,14 +185,12 @@ namespace EmployeeManagment.Migrations
 
             modelBuilder.Entity("EmployeeManagment.Models.Department", b =>
                 {
-                    b.Navigation("Employee")
-                        .IsRequired();
+                    b.Navigation("Employee");
                 });
 
             modelBuilder.Entity("EmployeeManagment.Models.Employee", b =>
                 {
-                    b.Navigation("Contract")
-                        .IsRequired();
+                    b.Navigation("Contract");
                 });
 #pragma warning restore 612, 618
         }

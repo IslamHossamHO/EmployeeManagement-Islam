@@ -15,12 +15,11 @@ namespace EmployeeManagment.Models
         [EmailAddress]
         public required string Email { get; set; }
 
-        public required int DepartmentID { get; set; }
+        public int DepartmentID { get; set; }
 
-        public IList<Project> Projects { get; set; }
+        public IList<Project>? Projects { get; set; }
 
-        [ForeignKey("DepartmentID")]
-        public Department Department { get; set; }
-        public Contract Contract { get; set; }
+        public Department? Department { get; set; }
+        public Contract? Contract { get; set; }
     }
 }

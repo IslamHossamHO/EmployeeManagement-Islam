@@ -161,3 +161,7 @@ F:\School\Tasks\EmployeeManagment\obj\Debug\net9.0\refint\EmployeeManagment.dll
 F:\School\Tasks\EmployeeManagment\obj\Debug\net9.0\EmployeeManagment.pdb
 F:\School\Tasks\EmployeeManagment\obj\Debug\net9.0\EmployeeManagment.genruntimeconfig.cache
 F:\School\Tasks\EmployeeManagment\obj\Debug\net9.0\ref\EmployeeManagment.dll
+F:\School\Tasks\EmployeeManagment\obj\Debug\net9.0\EmployeeManagment.sourcelink.json
+F:\School\Tasks\EmployeeManagment\bin\Debug\net9.0\Swashbuckle.AspNetCore.Swagger.dll
+F:\School\Tasks\EmployeeManagment\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+F:\School\Tasks\EmployeeManagment\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerUI.dll

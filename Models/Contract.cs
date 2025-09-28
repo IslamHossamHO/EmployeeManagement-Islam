@@ -13,6 +13,6 @@ namespace EmployeeManagment.Models
         public required int EmployeeID { get; set; }
 
         [ForeignKey("EmployeeID")]
-        public Employee Employee { get; set; }
+        public Employee? Employee { get; set; }
     }
 }

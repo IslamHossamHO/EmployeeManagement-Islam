@@ -9,6 +9,6 @@ namespace EmployeeManagment.Models
         public required string Name { get; set; }
         public required string Description { get; set; }
         
-        public IList<Employee> Employees { get; set; }
+        public IList<Employee>? Employees { get; set; }
     }
 }

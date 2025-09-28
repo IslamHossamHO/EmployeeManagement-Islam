@@ -17,8 +17,7 @@ namespace EmployeeManagment.Data
             modelBuilder.Entity<Employee>()
                 .HasOne(e => e.Department)
                 .WithMany()
-                .HasForeignKey(e => e.DepartmentID)
-                .OnDelete(DeleteBehavior.Restrict);
+                .HasForeignKey(e => e.DepartmentID);
 
             modelBuilder.Entity<Employee>()
                 .HasMany(e => e.Projects)
@@ -27,10 +26,7 @@ namespace EmployeeManagment.Data
             modelBuilder.Entity<Employee>()
                 .HasOne(e => e.Contract)
                 .WithOne(c => c.Employee)
-                .HasForeignKey<Contract>(c => c.EmployeeID)
-                .OnDelete(DeleteBehavior.Cascade);
-
-            base.OnModelCreating(modelBuilder);
+                .HasForeignKey<Contract>(c => c.EmployeeID);
         }
     }
 }
